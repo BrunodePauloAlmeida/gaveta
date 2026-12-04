@@ -1,0 +1,12 @@
+/target/
+
+# Local data
+/data/
+*.log
+
+# Python harness
+__pycache__/
+.venv/
+
+# Windows download marks
+*:Zone.Identifier

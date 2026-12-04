@@ -1,0 +1,13 @@
+[package]
+name = "gaveta"
+version = "0.1.0"
+edition = "2021"
+description = "A SQL database written from scratch, with B+ trees, a write-ahead log, snapshot transactions and a query planner."
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1
